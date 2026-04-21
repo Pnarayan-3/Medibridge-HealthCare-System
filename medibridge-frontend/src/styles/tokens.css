@@ -1,0 +1,116 @@
+:root {
+  --font-sans: "Manrope", "Segoe UI", "Inter", system-ui, sans-serif;
+  --font-display: "Sora", "Manrope", sans-serif;
+
+  --bg-app: #f6f9fc;
+  --bg-surface: #ffffff;
+  --bg-muted: #ecf3fb;
+  --bg-accent-soft: #e7f1ff;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #0f1f36;
+  --text-secondary: #49627e;
+  --text-muted: #7b8ea8;
+  --text-on-brand: #ffffff;
+
+  --brand-50: #eff6ff;
+  --brand-100: #dbeaff;
+  --brand-200: #bfdcff;
+  --brand-500: #3987e6;
+  --brand-600: #2e74cc;
+  --brand-700: #235ca8;
+
+  --success: #2d9d71;
+  --warning: #e9a738;
+  --danger: #d85757;
+  --info: #3e7fe5;
+
+  --border-soft: #e2eaf4;
+  --border-strong: #c5d5e8;
+
+  --shadow-xs: 0 1px 3px rgba(38, 76, 118, 0.05);
+  --shadow-sm: 0 4px 12px rgba(28, 66, 105, 0.06);
+  --shadow-md: 0 12px 32px rgba(28, 66, 105, 0.1);
+  --shadow-lg: 0 20px 48px rgba(28, 66, 105, 0.13);
+
+  /* Layout hardcoded overrides */
+  --sidebar-bg: linear-gradient(180deg, #1a3a8a 0%, #1e40af 100%);
+  --topbar-bg: rgba(255, 255, 255, 0.92);
+  --nav-hover: rgba(255, 255, 255, 0.1);
+  --avatar-bg: linear-gradient(145deg, #7fb3f1, #4e8dd7);
+  --user-menu-bg: #ffffff;
+  --public-bg: #ffffff;
+  --public-footer-bg: #fafcfe;
+  --hero-bg: linear-gradient(135deg, #3b82f6 0%, #2563eb 50%, #4f8ffd 100%);
+  --hero-media-bg: rgba(255,255,255,0.12);
+  --feature-img-bg: linear-gradient(145deg, #f3f8ff 0%, #e9f2ff 100%);
+  --dashboard-btn-bg: linear-gradient(180deg, #f8fbff 0%, #eef5ff 100%);
+  --auth-bg: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(186, 210, 245, 0.22) 0%, transparent 70%), radial-gradient(ellipse 60% 50% at 80% 100%, rgba(199, 210, 254, 0.18) 0%, transparent 70%), linear-gradient(180deg, #f8fbff 0%, #fff 100%);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  --container: 1280px;
+}
+
+/* ── Dark Mode ── */
+[data-theme="dark"] {
+  --bg-app: #0f1419;
+  --bg-surface: #1a2332;
+  --bg-muted: #1e2a3a;
+  --bg-accent-soft: #1c2d42;
+  --bg-elevated: #1e2a3a;
+
+  --text-primary: #e8edf3;
+  --text-secondary: #9bafc8;
+  --text-muted: #6b819a;
+  --text-on-brand: #ffffff;
+
+  --brand-50: #172236;
+  --brand-100: #1c2d47;
+  --brand-200: #264068;
+  --brand-500: #4a9af5;
+  --brand-600: #5aa8ff;
+  --brand-700: #7abcff;
+
+  --success: #3dbf8a;
+  --warning: #f0b84d;
+  --danger: #ef6b6b;
+  --info: #5a9af5;
+
+  --border-soft: #2a3a4e;
+  --border-strong: #3a4d64;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.4);
+
+  --sidebar-bg: linear-gradient(180deg, #141c28 0%, #111922 100%);
+  --topbar-bg: rgba(20, 28, 40, 0.92);
+  --nav-hover: #1e2d42;
+  --avatar-bg: linear-gradient(145deg, #4a8ad4, #3670b5);
+  --user-menu-bg: #1a2332;
+  --public-bg: #0f1419;
+  --public-footer-bg: #111922;
+  --hero-bg: linear-gradient(135deg, #0a1628 0%, #162544 50%, #0f1f3d 100%);
+  --hero-media-bg: rgba(255,255,255,0.06);
+  --feature-img-bg: linear-gradient(145deg, #162033 0%, #1a2a40 100%);
+  --dashboard-btn-bg: linear-gradient(180deg, #162033 0%, #1a2a40 100%);
+  --auth-bg: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(30, 60, 100, 0.25) 0%, transparent 70%), radial-gradient(ellipse 60% 50% at 80% 100%, rgba(40, 50, 80, 0.2) 0%, transparent 70%), linear-gradient(180deg, #0f1419 0%, #141c28 100%);
+}

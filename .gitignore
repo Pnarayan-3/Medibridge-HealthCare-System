@@ -1,0 +1,26 @@
+# IDE & workspace
+.metadata/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Java / Maven
+*.class
+*.jar
+*.war
+target/
+
+# Node
+node_modules/
+dist/
+
+# Misc
+*.log
+*.tmp
